@@ -71,6 +71,11 @@
   },
   "recentPurchases": [
     {
+      "name": "schmutzpoint",
+      "avatar": "https://crafthead.net/avatar/fb5f0fc02c7c4faeacae2d94cd1934d8/100",
+      "gems": 1100
+    },
+    {
       "name": "duti02",
       "avatar": "https://crafthead.net/avatar/64dc02745d4f42ecb3eb4069563e7a16/100",
       "gems": 1100
@@ -84,12 +89,7 @@
       "name": "UsujioTarako",
       "avatar": "https://crafthead.net/avatar/a36fa140fb8242fda3597e036d64b49e/100",
       "gems": 1100
-    },
-    {
-      "name": "AtheroX1311",
-      "avatar": "https://crafthead.net/avatar/99be3c12049b41969cf98312f88e1728/100",
-      "gems": 1100
     }
   ],
-  "scrapedAt": "2026-11-06T00:08:46.500Z"
+  "scrapedAt": "2026-11-15T15:00:14.344Z"
 }
