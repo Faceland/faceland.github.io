@@ -40,6 +40,7 @@ export const QuoteTicker = () => {
     { text: 'Uninspired!', author: 'Somebody from Dominion' },
     { text: 'i think there is way too much going on', author: 'n3ttspend' },
     { text: 'Ability contest results WHEN?!', author: 'Faceland Community' },
+    { text: 'really server fr', author: 'Sword739' },
   ];
 
   const getQuoteElements = () => {
